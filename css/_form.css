@@ -1,0 +1,100 @@
+@import 'global.css';
+
+/* --- Reusable Form Styles --- */
+.form-card {
+    background-color: #fff;
+    border-radius: 1rem;
+    padding: 1.5rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    max-width: 600px;
+    margin: 2rem auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Form headers */
+.form-card header {
+    background-color: wheat;
+    padding: 0.5rem 1rem;
+    border-radius: 1rem;
+    text-align: center;
+    font-weight: 600;
+    font-size: 1.4rem;
+    margin-bottom: 1rem;
+}
+
+/* Form structure */
+.form-card form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+/* Form fields wrapper */
+.form-card form .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+}
+
+/* Labels */
+.form-card label {
+    font-weight: 500;
+}
+
+/* Inputs & Textareas */
+.form-card input,
+.form-card textarea {
+    padding: 0.5rem 0.8rem;
+    border-radius: 0.5rem;
+    border: 1px solid #ccc;
+    font-family: inherit;
+    font-size: 1rem;
+    transition: border-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.form-card input:focus,
+.form-card textarea:focus {
+    border-color: wheat;
+    box-shadow: 0 0 4px rgba(218, 165, 32, 0.5);
+    outline: none;
+}
+
+/* Submit button */
+.form-card button {
+    background-color: wheat;
+    color: black;
+    border: none;
+    padding: 0.6rem 1.2rem;
+    border-radius: 1rem;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.form-card button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Responsive layout: labels next to inputs on wider screens */
+@media (min-width: 700px) {
+    .form-card form .form-group.horizontal {
+        flex-direction: row;
+        align-items: center;
+        gap: 1rem;
+    }
+
+    .form-card form .form-group.horizontal label {
+        flex: 0 0 140px;
+        margin-bottom: 0;
+    }
+
+    .form-card form .form-group.horizontal input,
+    .form-card form .form-group.horizontal textarea {
+        flex: 1;
+    }
+}

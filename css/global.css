@@ -1,0 +1,59 @@
+@import 'variables.css';
+
+*{
+    font-family: var(--main-font);
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: var(--bg-color);
+    font-weight: 200;    
+}
+
+h1, h2, h3 {
+    font-weight: 200;
+}
+
+header {
+    background-color: var(--bg-header-color);
+    padding: clamp(1em, 1vw, 3vw) clamp(2em, 2vw, 4vw);
+    text-align: center;
+}   
+
+nav {
+    background-color: var(--bg-nav-color);
+
+    ul {
+        display: flex;
+        gap: 5px;
+        list-style: none;
+        justify-content: center;
+
+        li a {
+            color: var(--link-default-color);
+            text-decoration: none;
+            font-weight: 200;
+        }
+
+        li a:hover {
+            color: var(--link-active-color);
+            font-weight: 400;
+        }
+        
+    }
+}
+
+img { 
+    width: 100%; 
+    height: auto;
+}
+ 
+footer {
+    text-align: center;
+}
+
+
+
+

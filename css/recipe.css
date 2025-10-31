@@ -1,0 +1,82 @@
+@import 'variables.css';
+@import 'global.css';
+
+:root {
+    --imgMaxWidth: 320px;
+}
+
+/* Recipe page container */
+#recipe-info {
+    background-color: #fff;
+    border-radius: 1rem;
+    padding: 1rem;
+    max-width: 900px;
+    margin: 2rem auto;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    font-family: 'Segoe UI', sans-serif;
+    color: #333;
+
+    header {
+        font-size: 1.8rem;
+        font-weight: 600;
+        text-align: center;
+        background-color: wheat;
+        padding: 0.5rem 1rem;
+        border-radius: 1rem;
+        margin-bottom: 1rem;
+    }
+
+    img {
+        width: 100%;
+        max-width: var(--imgMaxWidth);
+        display: block;
+        margin: 0 auto 1rem auto;
+        border-radius: 1rem;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    .recipe-attributes {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .recipe-attribute {
+        background-color: rgba(241, 241, 241, 0.635);
+        padding: 0.3rem 0.6rem;
+        border-radius: 8px;
+        font-size: 0.85rem;
+        color: black;
+        margin: 0.4rem;
+    }
+
+    #recipe-ingredients {
+        margin-top: 2rem;
+        ul {
+            list-style: none;
+        }
+        li {
+            background-color: #f8f3e8; /* soft wheat vibe */
+            padding: 0.3rem 0.6rem;
+            border-radius: 8px;
+            margin-bottom: 0.3rem;
+        }
+    }
+
+    /* Layout for larger screens */
+    @media (min-width: 600px) {
+        display: grid;
+        grid-template-columns: var(--imgMaxWidth) 1fr;
+        grid-template-areas: 
+            "header header"
+            "picture ingredients"
+            "instructions instructions";
+        column-gap: 2rem;
+        row-gap: 1.5rem;
+
+        header { grid-area: header; }
+        img { grid-area: picture; justify-self: center; }
+        #recipe-ingredients { grid-area: ingredients; }
+        #recipe-instructions { grid-area: instructions; }
+    }
+}

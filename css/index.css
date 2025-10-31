@@ -1,0 +1,56 @@
+@import 'global.css';
+
+
+#recipe-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    justify-content: center;
+    
+    article {
+        position: relative;
+        overflow: hidden;
+        background-color: #fff;
+        border-radius: 12px;
+        width: 320px;
+        padding: 1rem;
+        text-align: center;
+        transition: transform 0.2s ease-in-out;
+        header {
+            background-color: wheat;
+        }
+        a {
+            background-color:  wheat;
+            color: black;
+            border: none;
+            padding: 0.3rem 1rem;
+            border-radius: 100px; 
+            text-decoration: none;
+            cursor: pointer;
+        }
+        img{
+            margin-bottom: 7px;
+        }
+      }
+      article:hover {
+        transform: translateY(-5px);
+      }
+
+    .recipe-attribute {
+        background-color: rgba(0, 0, 0, 0.418);
+        padding: 0.3rem 0.6rem;
+        border-radius: 8px;
+        font-size: 0.85rem;
+        color: white;
+    }
+    .recipe-attributes {
+        position: absolute;      
+        top: 320px;               /* distance from top of the card/image */
+        left: 50%;               /* move left edge to center */
+        transform: translateX(-50%); /* shift container left by half its width */
+        display: flex;
+        flex-direction: row;     /* horizontal attributes */
+        gap: 0.3rem;             /* spacing between attributes */
+    }
+}
+

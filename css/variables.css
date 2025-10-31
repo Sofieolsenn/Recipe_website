@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Lexend+Zetta:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+/*colors*/
+:root{
+    --bg-color: #d8ead7;
+    --bg-nav-color: #d8ead7;
+    --bg-header-color: #d8ead7;
+    
+    --text-light-color: white;
+    --text-gray-color: #D3DAD9;
+    --text-medium-color: #715A5A;
+    --text-dark-color: #24221e;
+
+    --link-default-color: #000000;
+    --link-active-color: #1D546C;
+
+    --btn-color: #C4A484;
+    --btn-color-hover: #B87C4C;
+}
+
+/*fonts*/
+:root{
+    --main-font: 'Poppins', 'sans-serif';
+}
+
+/*width*/
+:root {
+    --thumbnailDimension: 200px;
+}
+
